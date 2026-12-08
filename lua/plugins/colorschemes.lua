@@ -63,41 +63,16 @@ return {
     priority = 1000,
   },
   {
-    "metalelf0/kintsugi-nvim",
+    "ficd0/ashen.nvim",
     lazy = false,
     priority = 1000,
-    config = function()
-      require("kintsugi").setup({
-        variant = "dark", -- "dark" | "flared"
-        transparent = true,
-        terminal_colors = true,
-        bold_keywords = true,
-        italic_comments = false,
-      })
-    end,
   },
   {
-    "OldJobobo/retro-82.nvim",
+    "rebelot/kanagawa.nvim",
     lazy = false,
     priority = 1000,
     opts = {
       transparent = true,
-      terminal_colors = true,
     },
-  },
-  {
-    "rockerBOO/boo-colorscheme-nvim",
-    lazy = false,
-    priority = 1000,
-  },
-  {
-    "HoNamDuong/hybrid.nvim",
-    lazy = false,
-    priority = 1000,
-  },
-  {
-    "ficd0/ashen.nvim",
-    lazy = false,
-    priority = 1000,
   },
 }
