@@ -51,37 +51,7 @@ opt.foldmethod = "expr"
 opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
 opt.foldlevel = 99
 
-require("vim._core.ui2").enable({
-  msg = {
-    target = "msg",
-    targets = {
-      emsg = "paper",
-      echoerr = "paper",
-      lua_error = "paper",
-      rpc_error = "paper",
-      list_cmd = "paper",
-      verbose = "paper",
-      shell_cmd = "paper",
-      shell_err = "paper",
-      shell_out = "paper",
-      shell_ret = "paper",
-      progress = "paper",
-      search_cmd = "cmd",
-      search_count = "cmd",
-      completion = "cmd",
-      wildlist = "cmd",
-      confirm = "cmd",
-      typed_cmd = "cmd",
-    },
-    msg = {
-      height = 0.3,
-      timeout = 5000,
-    },
-    paper = {
-      height = 0.5,
-    },
-  },
-})
+require("vim._core.ui2").enable({})
 
 opt.more = false
 opt.inccommand = "split"
