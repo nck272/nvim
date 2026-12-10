@@ -51,7 +51,22 @@ opt.foldmethod = "expr"
 opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
 opt.foldlevel = 99
 
-require("vim._core.ui2").enable({})
+require("vim._core.ui2").enable({
+  enable = true,
+  msg = {
+    targets = {
+      [""] = "cmd",
+      empty = "cmd",
+      bufwrite = "paper",
+      confirm = "cmd",
+      emsg = "pager",
+      echo = "paper",
+      echomsg = "paper",
+      lua_print = "pager",
+      list_cmd = "pager",
+    },
+  },
+})
 
 opt.more = false
 opt.inccommand = "split"
