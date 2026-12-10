@@ -19,8 +19,8 @@ local colors = {
   black3 = "#2c2e33",
   black4 = "#4f5258",
 
-  background = "#14161B",
-  gutter = "#14161B",
+  background = "#181616",
+  gutter = "#181616",
   selection = "#0000ff",
   text = "#D8D8DE",
   comment = "#53d549",
